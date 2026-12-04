@@ -1,0 +1,318 @@
+/* VARANASI COLOR PALETTE VARIABLES */
+:root {
+  --bg-sandstone: #FAF4E8;
+  --surface-cream: #FFFDF9;
+  --saffron-primary: #D95D1E;
+  --saffron-light: #F3E2D2;
+  --ganges-indigo: #1B3B48;
+  --text-umber: #2B2118;
+  --border-stone: #D8C7B0;
+}
+
+/* RESET & BASE STYLES */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-sandstone);
+  color: var(--text-umber);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
+
+/* HEADER & HEADING */
+.site-header {
+  background-color: var(--surface-cream);
+  border-bottom: 4px solid var(--saffron-primary);
+  padding: 2.5rem 1rem 1.5rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  color: var(--saffron-primary);
+  font-size: 3rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  color: var(--ganges-indigo);
+  font-style: italic;
+  min-height: 1.5rem;
+  margin-top: 0.4rem;
+}
+
+/* NAVIGATION LINKS BAR */
+.nav-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-stone);
+}
+
+.nav-links a {
+  color: var(--ganges-indigo);
+  text-decoration: none;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-weight: 600;
+  padding: 0.3rem 0.6rem;
+  min-width: 80px;
+  min-height: 30px;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--saffron-primary);
+  border-bottom-color: var(--saffron-primary);
+}
+
+/* MAIN LAYOUT CONTAINER */
+.container {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+/* IMAGE PLACEHOLDER FRAMES */
+.image-frame {
+  width: 100%;
+  background-color: var(--saffron-light);
+  border: 2px dashed var(--saffron-primary);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 2rem 0;
+}
+
+.top-image {
+  height: 380px;
+  margin-top: 0;
+}
+
+.middle-image {
+  height: 500px;
+  flex-direction: column;
+}
+
+.middle-image img {
+  flex: 1;
+  min-height: 0;
+  height: auto;
+}
+
+.middle-image figcaption {
+  flex: 0 0 auto;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.placeholder-label {
+  color: var(--saffron-primary);
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Ensures any <img> you place inside the frame fits cleanly */
+.image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* PARAGRAPH & TEXT CONTAINERS (Ghats) */
+.content-box {
+  background-color: var(--surface-cream);
+  border: 1px solid var(--border-stone);
+  border-left: 5px solid var(--saffron-primary);
+  border-radius: 4px;
+  padding: 2rem;
+  margin: 2rem 0;
+}
+
+.content-box h2 {
+  color: var(--ganges-indigo);
+  margin-bottom: 1rem;
+  min-height: 2rem;
+}
+
+.content-box p {
+  margin-bottom: 1.2rem;
+  min-height: 3.5rem; /* Keeps empty space visible before you type */
+}
+
+.ghats-image {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  margin-top: 1.5rem;
+  border-radius: 6px;
+}
+.ghat-quote {
+  font-style: italic;
+  background-color: #fdf6ec;   /* Warm, distinct box background */
+  color: #3b2f2f;              /* Dark readable text */
+  border-left: 4px solid #c97a3d;
+  border-radius: 6px;          /* Slightly rounded corners */
+  padding: 16px 20px;          /* Space inside the box */
+  margin: 16px 0 16px 0;          /* Space above the box, below the <p> */
+}
+.temple-image {
+  display: block;
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  margin-top: 1.5rem;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+/* LINKS LIST FRAME */
+.links-box {
+  margin-top: 1.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--border-stone);
+}
+
+.links-box h3 {
+  color: var(--saffron-primary);
+  font-size: 1.15rem;
+  margin-bottom: 0.75rem;
+  min-height: 1.5rem;
+}
+
+.links-box ul {
+  list-style-position: inside;
+}
+
+.links-box li {
+  margin-bottom: 0.5rem;
+  min-height: 1.5rem;
+}
+
+.links-box a {
+  color: var(--ganges-indigo);
+  text-decoration: underline;
+}
+
+.links-box a:hover {
+  color: var(--saffron-primary);
+}
+
+/* FOOTER: CONTACT & COPYRIGHT */
+.site-footer {
+  background-color: var(--ganges-indigo);
+  color: var(--bg-sandstone);
+  border-top: 4px solid var(--saffron-primary);
+  margin-top: 3rem;
+  padding: 2.5rem 1.25rem;
+}
+
+.footer-content {
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+}
+
+.contact-space h3 {
+  color: #F4A261;
+  margin-bottom: 0.6rem;
+}
+
+.contact-space p {
+  min-height: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.copyright-space p {
+  min-height: 1.5rem;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+.food-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.food-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.food-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* Crops images cleanly without stretching */
+  display: block;
+}
+
+.food-info {
+  padding: 1rem 1.25rem;
+}
+
+.food-info h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.food-info p {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #4a5568;
+}
+/* =========================================
+   Cultural Heritage Images & Captions
+   ========================================= */
+.culture-image {
+  display: block;
+  width: 100%;
+  max-width: 750px;
+  height: 360px;
+  object-fit: cover;
+  margin: 1rem auto 0.5rem; /* Small bottom margin so caption stays close */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.image-caption {
+  max-width: 750px;
+  margin: 0 auto 2rem; /* Space below the caption before the next paragraph */
+  font-size: 0.9rem;
+  color: #555555;
+  text-align: center;
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  .culture-image {
+    height: 220px;
+  }
+}
